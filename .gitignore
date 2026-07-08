@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs / temp
+*.log
+*.tmp
+.env
+
+# Archives (in case raw/original screenshots or exports are dropped here locally)
+*.zip
+*.tar.gz
